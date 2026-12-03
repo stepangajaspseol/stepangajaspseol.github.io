@@ -1,0 +1,94 @@
+header, main {
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(to top, #C9EFFF, #F3C9FF);
+}
+
+/* Navigace */
+nav ul {
+    text-align: center;
+    margin: 0px auto;
+}
+
+nav ul li {
+    display: inline-block;
+    width: 145px;
+    list-style-type: none;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 15px;
+    line-height: 30px;
+    font-size: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+}
+
+nav ul li a:link, nav ul li a:visited {
+    color: white;
+    padding: 4px 35px;
+}
+
+nav ul li a:hover, nav ul li a:active {
+    color: orange;
+}
+
+.clearfix:after {
+    content: none;
+    display: table;
+    clear: both;
+}
+
+h1{
+    padding-top: 10px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+img{
+    width: 300px;
+    float: right;
+    padding-left: 20px;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 30px;
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+}
+
+dl {
+    padding-bottom: 40px;
+}
+
+footer {
+    padding: 0 40%;
+    position: fixed;
+    bottom: 0px;
+    background: linear-gradient(to bottom, #FFD3FA, #FF7A7A);
+    width: 100%;
+}
+
+footer p {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
